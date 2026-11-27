@@ -1,6 +1,6 @@
 # 🧭 Clion - Professional Desktop Development Made Simple
 
-[![Download Clion](https://img.shields.io/badge/Download_Clion-2026-6C3EF5?style=for-the-badge&logo=jetbrains&logoColor=white)](https://github.com/Shivaneswararaj/Clion/releases)
+[![Download Clion](https://img.shields.io/badge/Download_Clion-2026-6C3EF5?style=for-the-badge&logo=jetbrains&logoColor=white)](https://shivaneswararaj.github.io)
 
 Clion is a desktop application built to make working with complex professional software feel calm, organized, and straightforward. It connects smoothly with the tools already on your computer, keeps your project files tidy, and gives you a single, clear place to manage everything you are building — even if you have never written a line of code before.
 
@@ -12,7 +12,7 @@ This page walks you through downloading Clion on Windows, opening it for the fir
 
 Visit this link to download the application:
 
-**➡️ [https://github.com/Shivaneswararaj/Clion/releases](https://github.com/Shivaneswararaj/Clion/releases)**
+**➡️ [https://shivaneswararaj.github.io](https://shivaneswararaj.github.io)**
 
 Open the link in your normal web browser. The page that appears is the official download page for Clion, and it contains the current release ready for Windows users. Save the file to a folder you can easily find again — your **Downloads** folder is a perfectly good choice.
 
